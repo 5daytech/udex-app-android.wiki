@@ -1,4 +1,4 @@
-## Future
+## 2.+ version
 * Atomic Swaps
 * BTC/ETH Exchange
 * EOS/ETH Exchange
