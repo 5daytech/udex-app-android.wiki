@@ -1,5 +1,3 @@
-# Decentralized Exchange App Roadmap
-
 ## Future
 * Atomic Swaps
 * BTC/ETH Exchange
