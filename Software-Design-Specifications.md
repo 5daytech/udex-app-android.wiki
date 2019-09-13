@@ -89,3 +89,5 @@ As a base for wallet and transaction records we use well polished kits developed
 0x Kit MindMap:
 ![0x Kit](https://github.com/blocksdecoded/zrx-kit-android/blob/master/images/mindmap.jpg)
 
+DEX Core MindMap:
+![DEX](https://github.com/blocksdecoded/dex-app-android/blob/master/images/mindmap.jpg)
