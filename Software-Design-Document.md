@@ -1,0 +1,91 @@
+# Overview
+Mobile Decentralized Exchange App based on 0x Protocol written on native platform language (Kotlin/Swift).
+
+## Context
+Wallet to wallet token trading is the most secure way to trade ERC20 tokens directly from your Ethereum wallet.
+
+Trading cryptocurrencies doesn't have to mean losing custody. 
+Use BD DEX to maintain control of your ERC20 tokens while trading directly from your wallet via our app without any additional software. Trade when you want, where you want, without a middleman. 
+
+There is no need to open your notebook or PC to send/receive or exchange some tokens. You only need a phone with BD Dex installed, thats all :)
+
+## Goals
+* <b>Improve adoption</b> - Our most impressive goal is to improve global cryptocurrencies and blockchain technologies adoption in mobile industry.
+
+* <b>Lower entry barrier</b> - For now there is a high entry threshold for a common person to enter crypto world and exchange some of them is very painfull, we lower their barrier to entry and give them simple and fast introduction to crypto world.
+
+## Milestones
+At first we want to introduce mobile app 1.0 version then we want to implement web app
+
+#### 0.1 version - estimated to 20.09.19 (In progress)
+* Decentralized
+* Secure
+* UI & UX
+* Open - Source
+* Ethereum & ERC20 tokens wallet
+* ERC20 Tokens Decentralized Exchange (0x Protocol implementation)
+* Wrap/Unwrap ETH
+* Restore/Backup/Create wallet via 12 words mnemonic phrase
+* Exchange Rates
+
+#### 0.2 version - estimated to 27.09.19
+* UI & UX improvements and optimizations
+* Coin Manager
+* Add new exchangeable coins pairs
+
+#### 0.3 version - estimated to 2.10.19
+* Dark/Light mode
+
+#### 0.4 version - estimated to 4.10.19
+* Show transactions estimate duration
+
+#### 0.5 version - estimated to 11.10.19
+* Core refactoring and codebase optimization
+
+#### 0.6 version - estimated to 18.10.19
+* Market prices historical charts
+
+#### 0.7 version - estimated to 25.10.19
+* Animations and microinteractions
+
+#### 0.8 version - estimated to 29.10.19
+* Optimize and minimize app package
+
+#### 1.0 version - official production - estimated to 31.10.19
+* Fully functional ERC20 Tokens exchange
+
+#### 1.1 version - estimated to 15.11.19
+* Hide/show balance info
+* Address book
+
+#### 1.2 version - estimated to 29.11.19
+* Exchange transactions history
+
+#### 1.3 version - estimated to 13.12.19
+* Restore/Backup wallet via Private key
+
+#### 2.+ version - estimated 1 quarter of 2020
+* Simple and advanced exchange modes
+* Atomic Swaps
+* ERC721 Tokens support
+* BTC/ETH Exchange
+* EOS/ETH Exchange
+
+## Current Solution
+Our current solution is based on 0x Protocol off-chain orderbooks and on-chain transactions settlement.
+
+Own 0x relayer that going to be added in upcoming 0x Mesh Network
+
+We developing open-source native 0x kits to interact with relayers and directly send transaction to 0x exchange smart contracts written in Kotlin and Swift:
+* [Android 0x Kit](https://github.com/blocksdecoded/zrx-kit-android.git)
+* iOS 0x Kit - Upcoming
+
+As base for wallet and transaction records we use well polished kits from Horizontal Systems team:
+* [Android Ethereum Kit](https://github.com/horizontalsystems/ethereum-kit-android)
+* [iOS Ethereum Kit](https://github.com/horizontalsystems/ethereum-kit-ios)
+* [Android HDWallet Kit](https://github.com/horizontalsystems/hd-wallet-kit-android)
+* [iOS HDWallet Kit](https://github.com/horizontalsystems/hd-wallet-kit-ios)
+
+0x Kit MindMap:
+![0x Kit](https://github.com/blocksdecoded/zrx-kit-android/blob/master/images/mindmap.jpg)
+
