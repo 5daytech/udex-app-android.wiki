@@ -86,8 +86,11 @@ As a base for wallet and transaction records we use well polished kits developed
 * [Android HDWallet Kit](https://github.com/horizontalsystems/hd-wallet-kit-android)
 * [iOS HDWallet Kit](https://github.com/horizontalsystems/hd-wallet-kit-ios)
 
-0x Kit MindMap:
+0x Kit:
 ![0x Kit](https://github.com/blocksdecoded/zrx-kit-android/blob/master/images/mindmap.jpg)
 
-DEX Core MindMap:
+DEX Core:
 ![DEX](https://github.com/blocksdecoded/dex-app-android/blob/master/images/mindmap.jpg)
+
+Simple Core Components Interaction:
+![Interaction](https://github.com/blocksdecoded/dex-app-android/blob/master/images/core_components_interaction.jpg)
