@@ -92,5 +92,5 @@ As a base for wallet and transaction records we use well polished kits developed
 DEX Core:
 ![DEX](https://github.com/blocksdecoded/dex-app-android/blob/master/images/mindmap.jpg)
 
-Simple Core Components Interaction:
+Simple Base Components Interaction:
 ![Interaction](https://github.com/blocksdecoded/dex-app-android/blob/master/images/core_components_interaction.jpg)
