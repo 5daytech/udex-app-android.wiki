@@ -93,4 +93,4 @@ DEX Core:
 ![DEX](https://github.com/blocksdecoded/dex-app-android/blob/master/images/mindmap.jpg)
 
 Simple Base Components Interaction:
-![Interaction](https://github.com/blocksdecoded/dex-app-android/blob/master/images/core_components_interaction.jpg)
+![Interaction](https://github.com/blocksdecoded/dex-app-android/blob/master/images/exchange_components_interaction.jpg)
