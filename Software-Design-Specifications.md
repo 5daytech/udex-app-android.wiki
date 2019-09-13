@@ -5,9 +5,9 @@ Mobile Decentralized Exchange App based on 0x Protocol written on native platfor
 Wallet to wallet token trading is the most secure way to trade ERC20 tokens directly from your Ethereum wallet.
 
 Trading cryptocurrencies doesn't have to mean losing custody. 
-Use BD DEX to maintain control of your ERC20 tokens while trading directly from your wallet via our app without any additional software. Trade when you want, where you want, without a middleman. 
+Use DEX to maintain control of your ERC20 tokens while trading directly from your wallet via our app without any additional software. Trade when you want, where you want, without a middleman. 
 
-There is no need to open your notebook or PC to send/receive or exchange some tokens. You only need a phone with BD Dex installed, thats all :)
+There is no need to open your notebook or PC to send/receive or exchange some tokens. You only need a phone with DEX installed on it, thats all :)
 
 ## Goals
 * <b>Improve adoption</b> - Our most impressive goal is to improve global cryptocurrencies and blockchain technologies adoption in mobile industry.
@@ -74,7 +74,7 @@ At first we want to introduce mobile app 1.0 version then we want to implement w
 ## Current Solution
 Our current solution is based on 0x Protocol off-chain orderbooks and on-chain transactions settlement.
 
-Own 0x relayer that going to be added in upcoming 0x Mesh Network
+Own 0x relayer that going to be added in upcoming 0x Mesh Network.
 
 We developing open-source native 0x kits to interact with relayers and directly send transaction to 0x exchange smart contracts written in Kotlin and Swift:
 * [Android 0x Kit](https://github.com/blocksdecoded/zrx-kit-android.git)
