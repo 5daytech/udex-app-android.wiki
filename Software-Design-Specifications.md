@@ -82,8 +82,8 @@ We are developing open-source native 0x kits to interact with relayers and direc
 
 As a base for wallet and transaction records we use well polished kits developed by Horizontal Systems team:
 * [Android Ethereum Kit](https://github.com/horizontalsystems/ethereum-kit-android)
-* [iOS Ethereum Kit](https://github.com/horizontalsystems/ethereum-kit-ios)
 * [Android HDWallet Kit](https://github.com/horizontalsystems/hd-wallet-kit-android)
+* [iOS Ethereum Kit](https://github.com/horizontalsystems/ethereum-kit-ios)
 * [iOS HDWallet Kit](https://github.com/horizontalsystems/hd-wallet-kit-ios)
 
 0x Kit:
