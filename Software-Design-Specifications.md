@@ -7,7 +7,7 @@ Wallet to wallet token trading is the most secure way to trade ERC20 tokens dire
 Trading cryptocurrencies doesn't have to mean losing custody. 
 Use DEX to maintain control of your ERC20 tokens while trading directly from your wallet via our app without any additional software. Trade when you want, where you want, without a middleman. 
 
-There is no need to open your notebook or PC to send, receive, or exchange some tokens. You only need a phone with DEX installed on it, that's it :)
+There is no need to open your notebook or PC to send, receive, or exchange tokens. You only need a phone with DEX installed on it, that's it :)
 
 ## Goals
 * <b>Improve adoption</b> - Our biggest goal is to improve global cryptocurrencies and promote blockchain technology adoption in the mobile industry.
