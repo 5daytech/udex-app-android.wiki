@@ -7,15 +7,15 @@ Wallet to wallet token trading is the most secure way to trade ERC20 tokens dire
 Trading cryptocurrencies doesn't have to mean losing custody. 
 Use DEX to maintain control of your ERC20 tokens while trading directly from your wallet via our app without any additional software. Trade when you want, where you want, without a middleman. 
 
-There is no need to open your notebook or PC to send/receive or exchange some tokens. You only need a phone with DEX installed on it, that's it :)
+There is no need to open your notebook or PC to send, receive, or exchange some tokens. You only need a phone with DEX installed on it, that's it :)
 
 ## Goals
-* <b>Improve adoption</b> - Our biggest goal is to improve global cryptocurrencies and promote blockchain technologies adoption in mobile industry.
+* <b>Improve adoption</b> - Our biggest goal is to improve global cryptocurrencies and promote blockchain technology adoption in the mobile industry.
 
-* <b>Lower entry barrier</b> - For now there is a high entry threshold for regular users to enter crypto world and exchange for some of them is very hard, we lower this barrier and give them simple and fast introduction to crypto world.
+* <b>Lower entry barrier</b> - Currently there is a high entry threshold for regular users to enter the crypto world, and exchange for some of them is very Hard. We lower this barrier and give them a simple and fast introduction to the crypto world.
 
 ## Milestones
-At first we want to introduce mobile app 1.0 version then we want to implement web app.
+First, we would like to introduce version 1.0 of the mobile app and next we will implement the web application.
 
 #### 0.1 version - estimated to 20.09.19 (In progress)
 * Decentralized
@@ -74,13 +74,13 @@ At first we want to introduce mobile app 1.0 version then we want to implement w
 ## Current Solution
 Our current solution is based on 0x Protocol off-chain orderbooks and on-chain transactions settlement.
 
-Own 0x relayer that will be added to upcoming 0x Mesh Network.
+Create own 0x relayer that will be added to upcoming 0x Mesh Network.
 
-We are developing open-source native 0x kits to interact with relayers and directly send transaction to 0x exchange smart contracts written in Kotlin and Swift:
+We are developing open-source native 0x kits to interact with relayers and directly send transactions to 0x exchange smart contracts written in Kotlin and Swift:
 * [Android 0x Kit](https://github.com/blocksdecoded/zrx-kit-android.git)
 * iOS 0x Kit - Upcoming
 
-As a base for wallet and transaction records we use well polished kits developed by Horizontal Systems team:
+As a base for wallet and transaction records we use well-polished kits developed by Horizontal Systems team:
 * [Android Ethereum Kit](https://github.com/horizontalsystems/ethereum-kit-android)
 * [Android HDWallet Kit](https://github.com/horizontalsystems/hd-wallet-kit-android)
 * [iOS Ethereum Kit](https://github.com/horizontalsystems/ethereum-kit-ios)
