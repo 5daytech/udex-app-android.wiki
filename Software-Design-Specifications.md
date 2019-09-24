@@ -17,7 +17,7 @@ There is no need to open your notebook or PC to send, receive, or exchange token
 ## Milestones
 First, we would like to introduce version 1.0 of the mobile app and next we will implement the web application.
 
-#### 0.1 version - estimated to 20.09.19 (In progress)
+#### 0.1 version - estimated to 25.09.19 (In progress)
 * Decentralized
 * Secure
 * UI & UX
