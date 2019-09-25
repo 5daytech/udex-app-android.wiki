@@ -68,6 +68,7 @@ First, we would like to introduce version 1.0 of the mobile app and next we will
 * Simple and advanced exchange modes
 * Atomic Swaps
 * ERC721 Tokens support
+* Wrap/Unwrap Bitcoin
 * BTC/ETH Exchange
 * EOS/ETH Exchange
 
