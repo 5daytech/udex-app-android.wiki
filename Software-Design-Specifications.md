@@ -17,7 +17,7 @@ There is no need to open your notebook or PC to send, receive, or exchange token
 ## Milestones
 First, we would like to introduce version 1.0 of the mobile app and next we will implement the web application.
 
-#### 0.1 version - estimated to 25.09.19 (Done)
+#### 0.1 version - estimated to 25.09.19 - Done
 * Decentralized
 * Secure
 * UI & UX
@@ -28,12 +28,12 @@ First, we would like to introduce version 1.0 of the mobile app and next we will
 * Restore/Backup/Create wallet via 12 words mnemonic phrase
 * Exchange Rates
 
-#### 0.2 version - estimated to 27.09.19 (In progress)
+#### 0.2 version - estimated to 27.09.19 - Done
 * UI & UX improvements and optimizations
 * Coin Manager
 * Add new exchangeable coins pairs
 
-#### 0.3 version - estimated to 2.10.19
+#### 0.3 version - estimated to 2.10.19 - In progress
 * Dark/Light mode
 
 #### 0.4 version - estimated to 4.10.19
