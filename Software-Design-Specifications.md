@@ -33,10 +33,10 @@ First, we would like to introduce version 1.0 of the mobile app and next we will
 * Coin Manager
 * Add new exchangeable coins pairs
 
-#### 0.3 version - estimated to 2.10.19 - In progress
+#### 0.3 version - estimated to 2.10.19 - Done
 * Dark/Light mode
 
-#### 0.4 version - estimated to 4.10.19
+#### 0.4 version - estimated to 4.10.19 - In Progress
 * Show transactions estimate duration
 
 #### 0.5 version - estimated to 11.10.19
