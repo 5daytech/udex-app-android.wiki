@@ -36,19 +36,16 @@ First, we would like to introduce version 1.0 of the mobile app and next we will
 #### 0.3 version - estimated to 2.10.19 - Done
 * Dark/Light mode
 
-#### 0.4 version - estimated to 4.10.19 - In Progress
-* Show transactions estimate duration
-
-#### 0.5 version - estimated to 11.10.19
+#### 0.4 version - estimated to 11.10.19 - In Progress
 * Core refactoring and codebase optimization
 
-#### 0.6 version - estimated to 18.10.19
+#### 0.5 version - estimated to 18.10.19
 * Market prices historical charts
 
-#### 0.7 version - estimated to 25.10.19
+#### 0.6 version - estimated to 25.10.19
 * Animations and microinteractions
 
-#### 0.8 version - estimated to 29.10.19
+#### 0.7 version - estimated to 29.10.19
 * Optimize and minimize app package
 
 #### 1.0 version - official production - estimated to 31.10.19
