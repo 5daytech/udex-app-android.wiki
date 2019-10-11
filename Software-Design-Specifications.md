@@ -36,10 +36,10 @@ First, we would like to introduce version 1.0 of the mobile app and next we will
 #### 0.3 version - estimated to 2.10.19 - Done
 * Dark/Light mode
 
-#### 0.4 version - estimated to 8.10.19 - In Progress
+#### 0.4 version - estimated to 11.10.19 - Done
 * UI & UX polishing
 
-#### 0.5 version - estimated to 11.10.19 - In Progress
+#### 0.5 version - estimated to 15.10.19 - In Progress
 * Core refactoring and codebase optimization
 
 #### 0.6 version - estimated to 18.10.19
