@@ -43,7 +43,7 @@ First, we would like to introduce version 1.0 of the mobile app and next we will
 * Improve usability of core features
 * Refactoring and codebase optimization
 
-#### 0.6 version - estimated to 18.10.19 - In Progress
+#### 0.6 version - estimated to 21.10.19 - In Progress
 * Market prices historical charts
 
 #### 0.7 version - estimated to 25.10.19
