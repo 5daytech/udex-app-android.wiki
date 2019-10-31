@@ -15,7 +15,7 @@ There is no need to open your notebook or PC to send, receive, or exchange token
 * <b>Lower entry barrier</b> - Currently there is a high entry threshold for regular users to enter the crypto world, and exchange for some of them is very Hard. We lower this barrier and give them a simple and fast introduction to the crypto world.
 
 ## Milestones
-First, we would like to introduce version 1.0 of the mobile app and next we will implement the web application.
+First, we would like to introduce version 1.0 of the mobile app and next, we will implement the web application.
 
 #### 0.1 version - estimated to 25.09.19 - Done
 * Decentralized
@@ -46,10 +46,10 @@ First, we would like to introduce version 1.0 of the mobile app and next we will
 #### 0.6 version - estimated to 21.10.19 - Done
 * Market prices historical charts
 
-#### 0.7 version - estimated to 25.10.19 - In Progress
+#### 0.7 version - estimated to 25.10.19 - Done
 * Animations and microinteractions
 
-#### 0.8 version - estimated to 29.10.19
+#### 0.8 version - estimated to 29.10.19 - In Progress
 * Optimize and minimize app package
 
 #### 1.0 version - official production - estimated to 31.10.19
@@ -76,7 +76,7 @@ First, we would like to introduce version 1.0 of the mobile app and next we will
 ## Current Solution
 Our current solution is based on 0x Protocol off-chain orderbooks and on-chain transactions settlement.
 
-Create own 0x relayer that will be added to upcoming 0x Mesh Network.
+Create own 0x relayer that will be added to the upcoming 0x Mesh Network.
 
 We are developing open-source native 0x kits to interact with relayers and directly send transactions to 0x exchange smart contracts written in Kotlin and Swift:
 * [Android 0x Kit](https://github.com/blocksdecoded/zrx-kit-android.git)
