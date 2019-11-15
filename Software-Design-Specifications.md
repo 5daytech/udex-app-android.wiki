@@ -54,18 +54,16 @@ First, we would like to introduce version 1.0 of the mobile app and next, we wil
 
 #### 0.9 version - estimated to 15.11.19 - In Progress
 * 'Buy crypto'
+* Exchange transactions history
 
-#### 1.0 version - official production - estimated to 17.11.19
+#### 1.0 version - official production - estimated to 20.11.19
 * Fully functional ERC20 Tokens exchange
 
-#### 1.1 version - estimated to 15.11.19
+#### 1.1 version - estimated ...
 * Hide/show balance info
 * Address book
 
-#### 1.2 version - estimated to 29.11.19
-* Exchange transactions history
-
-#### 1.3 version - estimated to 13.12.19
+#### 1.3 version - estimated ...
 * Restore/Backup wallet via Private key
 
 #### 2.+ version - estimated 1 quarter of 2020
