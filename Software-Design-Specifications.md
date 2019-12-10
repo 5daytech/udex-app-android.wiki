@@ -52,11 +52,11 @@ First, we would like to introduce version 1.0 of the mobile app and next, we wil
 #### 0.8 version - estimated to 29.10.19 - Done
 * Major features tests
 
-#### 0.9 version - estimated to 15.11.19 - In Progress
+#### 0.9 version - estimated to 15.11.19 - Done
 * 'Buy crypto'
 * Exchange transactions history
 
-#### 1.0 version - official production - estimated to 20.11.19
+#### 1.0 version - official production - Done
 * Fully functional ERC20 Tokens exchange
 
 #### 1.1 version - estimated ...
