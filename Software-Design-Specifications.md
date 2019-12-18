@@ -80,8 +80,8 @@ Our current solution is based on 0x Protocol off-chain orderbooks and on-chain t
 Create own 0x relayer that will be added to the upcoming 0x Mesh Network.
 
 We are developing open-source native 0x kits to interact with relayers and directly send transactions to 0x exchange smart contracts written in Kotlin and Swift:
-* [Android 0x Kit](https://github.com/blocksdecoded/zrx-kit-android.git)
-* iOS 0x Kit - Upcoming
+* [Android 0x Kit](https://github.com/5daytech/zrx-kit-android.git)
+* [iOS 0x Kit](https://github.com/5daytech/zrx-kit-ios)
 
 As a base for wallet and transaction records we use well-polished kits developed by Horizontal Systems team:
 * [Android Ethereum Kit](https://github.com/horizontalsystems/ethereum-kit-android)
